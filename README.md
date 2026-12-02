@@ -107,3 +107,7 @@ Open this repository as a project and run `demo/demo.tscn`. The scene is a small
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Lowbit Lab.
+
+## More PS1 assets
+
+Looking for low-poly PS1-style models, textures and sounds to go with the look? See [PS1-style assets for Godot 4](https://lowbitlab.github.io/godot-ps1-assets/) and the [Lowbit Lab store on itch.io](https://lowbitlab.itch.io/).
